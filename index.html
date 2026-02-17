@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PaaS Lab 02 — Azure Static Web Apps</title>
+  <style>
+    body { font-family: system-ui, Arial, sans-serif; margin: 0; background: #0b1220; color: #e6e6e6; }
+    header { padding: 28px 18px; background: linear-gradient(90deg, #1b2a52, #0b1220); }
+    main { max-width: 980px; margin: 0 auto; padding: 18px; }
+    .card { background: #121b33; border: 1px solid #223057; border-radius: 14px; padding: 16px; margin: 14px 0; }
+    a { color: #8ab4ff; }
+    code { background:#0b1220; padding:2px 6px; border-radius:8px; }
+    .pill { display:inline-block; padding:6px 10px; border-radius:999px; background:#1f2d55; border:1px solid #2e3f73; }
+    footer { opacity: .8; padding: 18px; text-align: center; }
+  </style>
+</head>
+<body>
+  <header>
+    <main>
+      <h1>Integruotų paslaugų tinklai ir debesų technologijos</h1>
+      <p class="pill">Laboratory Work 02 — PaaS (Azure Static Web Apps)</p>
+    </main>
+  </header>
+
+  <main>
+    <div class="card">
+      <h2>Deployment status</h2>
+      <p>This page is deployed from <b>GitHub</b> to <b>Azure Static Web Apps</b>.</p>
+      <ul>
+        <li><b>Repo:</b> <span id="repo">your-repo-url-here</span></li>
+        <li><b>Build pipeline:</b> GitHub Actions</li>
+        <li><b>Custom domain:</b> <code>name_paas.dclab.lt</code></li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>What I learned</h2>
+      <ul>
+        <li>How to publish a static site using Azure PaaS (Static Web Apps)</li>
+        <li>How CI/CD works via GitHub Actions</li>
+        <li>How DNS CNAME records connect custom domains to Azure</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Update test</h2>
+      <p>If you can see this line, you’re viewing the deployed version.</p>
+      <p><b>Last updated:</b> <span id="ts"></span></p>
+    </div>
+  </main>
+
+  <footer>
+    <small>© 2026 — PaaS Lab 02</small>
+  </footer>
+
+  <script>
+    document.getElementById("ts").textContent = new Date().toISOString();
+  </script>
+</body>
+</html>
